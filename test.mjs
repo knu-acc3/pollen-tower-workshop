@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {FLOORS,payload,responseText,makeApplication} from './core.mjs';
+test('uses a real community agent associated with the selected floor',()=>{assert.match(payload(FLOORS[0],'Welcome me to this tower').model,/^community\//);assert.notEqual(payload(FLOORS[0],'A task of sufficient length').model,payload(FLOORS[1],'A task of sufficient length').model)});
+test('rejects arbitrary agents and short briefs',()=>{assert.throws(()=>payload({agent:'private'},'A task of sufficient length'));assert.throws(()=>payload(FLOORS[0],'short'))});
+test('rejects empty responses and accepts actual text',()=>{assert.throws(()=>responseText({choices:[]}));assert.equal(responseText({choices:[{message:{content:'Ready'}}]}),'Ready')});
+test('local application has only intended fields and bounds',()=>{assert.deepEqual(makeApplication('  Example  ','  A company  '),{name:'Example',idea:'A company'});assert.throws(()=>makeApplication('','idea'))});
