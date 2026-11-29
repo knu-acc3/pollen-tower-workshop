@@ -6,9 +6,9 @@ A small, interactive tower of imagined companies, each using an existing Pollina
 
 ## Run
 
-Serve this folder over HTTPS or localhost (e.g. `python3 -m http.server`). The free examples need no sign-in. Connect with Pollinations Pay for one agent request per click; the consent screen lets you review the budget and expiry. Agents and their underlying model calls spend from the caller's balance. No requests occur without the user pressing the button. Review output before taking action. Community agents can change or become unavailable; response failures are shown without retry.
+Serve this folder over HTTPS or localhost (e.g. `python3 -m http.server`). The free examples need no sign-in. Connect with Pollinations Pay for one agent request per click; the consent screen lets you review the budget and expiry. Agents and their underlying model calls spend from the caller's balance. No requests occur without the user pressing the button. Each floor keeps its own brief and result for the current visit. Use starter briefs and the elevator to explore. Save selected results to a twelve-card local project board, mark your own decisions, and download a text copy. Examples remain explicitly labelled. Review output before taking action. Community agents can change or become unavailable; response failures are shown without retry.
 
-`polli-connect` uses the documented OAuth flow and keeps the token in session storage. This site does not save, show, or send that token to any other destination. A floor application is stored in local storage on the device only. Briefs are sent to Pollinations and its agent providers; do not include private information. No external messages or actions are performed by the application.
+`polli-connect` uses the documented OAuth flow and keeps the token in session storage. This site does not save, show, or send that token to any other destination. A floor application and any explicitly saved project cards are stored in local storage on the device only. API keys are never included in project cards. Briefs are sent to Pollinations and its agent providers; do not include private information. No external messages or actions are performed by the application.
 
 ## Validate
 
